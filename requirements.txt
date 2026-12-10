@@ -1,0 +1,11 @@
+numpy
+pandas
+Pillow
+opencv-python-headless
+scikit-image
+scikit-learn
+scipy
+joblib
+streamlit
+matplotlib
+pytest

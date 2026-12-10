@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# VisualSearch - CBIR Project
+# ==========================================
+
+# Dataset Caltech 101
+data/raw/*
+!data/raw/.gitkeep
+data/dataset/*
+!data/dataset/.gitkeep
+
+# Generated ML artifacts
+artifacts/*.npz
+artifacts/*.npy
+artifacts/*.joblib
+artifacts/*.pkl
+
+# Generated dataset manifest
+data/manifest.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dataset credentials
+kaggle.json
