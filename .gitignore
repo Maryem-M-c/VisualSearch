@@ -230,6 +230,7 @@ __marimo__/
 # Dataset Caltech 101
 data/raw/*
 !data/raw/.gitkeep
+
 data/dataset/*
 !data/dataset/.gitkeep
 
@@ -239,8 +240,11 @@ artifacts/*.npy
 artifacts/*.joblib
 artifacts/*.pkl
 
-# Generated dataset manifest
-data/manifest.csv
+# Lot 1 - Feature extraction deliverable
+!artifacts/features.npz
+
+# Dataset manifest - shared with the team
+!data/manifest.csv
 
 # IDE
 .vscode/
@@ -252,3 +256,4 @@ Thumbs.db
 
 # Dataset credentials
 kaggle.json
+

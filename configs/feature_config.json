@@ -1,0 +1,43 @@
+
+{
+  "version": "1.0",
+  "dataset": {
+    "name": "Caltech-101",
+    "num_classes": 25,
+    "images_per_class": 40,
+    "total_images": 1000,
+    "random_seed": 42,
+    "split": {
+      "train": 0.70,
+      "val": 0.15,
+      "test": 0.15
+    }
+  },
+  "preprocessing": {
+    "image_size": [128, 128]
+  },
+  "hsv": {
+    "bins": [8, 4, 4],
+    "normalization": "L1",
+    "dimension": 128
+  },
+  "lbp": {
+    "points": 8,
+    "radius": 1,
+    "method": "uniform",
+    "normalization": "L1",
+    "dimension": 10
+  },
+  "hog": {
+    "orientations": 9,
+    "pixels_per_cell": [8, 8],
+    "cells_per_block": [2, 2],
+    "block_norm": "L2-Hys",
+    "dimension": 8100
+  },
+  "output": {
+    "dtype": "float32",
+    "total_dimension": 8238,
+    "feature_order": ["hsv", "lbp", "hog"]
+  }
+}
