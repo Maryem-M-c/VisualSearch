@@ -9,3 +9,5 @@ joblib
 streamlit
 matplotlib
 pytest
+streamlit-option-menu
+plotly
